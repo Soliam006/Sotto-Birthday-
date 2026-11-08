@@ -73,9 +73,9 @@ supabase/
 1. **Authentication → Users → Add user → Create new user**: email + contraseña, marca *Auto Confirm User*.
 2. En **SQL Editor** ejecuta `supabase/scripts/create_admin.sql` sustituyendo el email.
 
-### Ensayo antes de la fiesta
-`supabase/scripts/reset_competition.sql` borra resultados, duelos, misiones e historial de
-puntos (conserva equipos y jugadores). Solo para ensayos.
+### Reinicios
+- `supabase/scripts/reset_competition.sql`: borra resultados, duelos, misiones e historial de puntos; conserva equipos y participantes. Útil tras un ensayo.
+- `supabase/scripts/full_reset_keep_admin.sql`: **borrado total** que deja la competición como recién instalada y conserva solo al juez cuyo email indiques (si el email no existe o no es juez, no borra nada). Elimina participantes y sus cuentas de invitado, restaura los equipos y modalidades por defecto y genera un nuevo código de invitación y una nueva clave de TV. Las imágenes de Spaghetti se borran a mano en Storage (Supabase no permite hacerlo con SQL).
 
 ---
 
